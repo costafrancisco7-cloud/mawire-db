@@ -74,44 +74,12 @@
       "lastAttemptAt": "2026-10-16T01:19:21.355Z",
       "ruleVersion": "strict-control-v3"
     },
-    "0001193125-26-421044": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-14T13:42:21.306Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001171843-26-006608": {
       "attempts": 5,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
       "lastAttemptAt": "2026-10-16T01:19:24.095Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-421215": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-14T18:36:47.238Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-421152": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-14T18:36:47.961Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-421151": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-14T18:36:48.347Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-039553": {
@@ -5387,19 +5355,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-478821": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
-      "lastAttemptAt": "2026-11-28T10:21:33.185Z",
+      "lastAttemptAt": "2026-11-28T18:54:27.354Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-124582": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-11-28T10:21:31.252Z",
+      "lastAttemptAt": "2026-11-28T18:54:25.416Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-132516": {
@@ -5411,5 +5379,5 @@
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-11-28T10:21:33.435Z"
+  "updatedAt": "2026-11-28T18:54:27.603Z"
 }
