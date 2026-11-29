@@ -2,22 +2,6 @@
   "version": 1,
   "ruleVersion": "strict-control-v3",
   "filings": {
-    "0001829126-26-011075": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "sec_party_roles_not_proven",
-      "error": null,
-      "lastAttemptAt": "2026-10-15T07:23:59.262Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001104659-26-115503": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "sec_party_roles_not_proven",
-      "error": null,
-      "lastAttemptAt": "2026-10-15T07:23:59.581Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001140361-26-039513": {
       "attempts": 5,
       "status": "needs_review",
@@ -5243,19 +5227,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-478821": {
-      "attempts": 4,
+      "attempts": 5,
       "status": "needs_review",
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
-      "lastAttemptAt": "2026-11-28T18:54:27.354Z",
+      "lastAttemptAt": "2026-11-29T08:42:38.983Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-124582": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-11-28T18:54:25.416Z",
+      "lastAttemptAt": "2026-11-29T08:42:37.624Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-132516": {
@@ -5267,5 +5251,5 @@
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-11-29T00:35:19.497Z"
+  "updatedAt": "2026-11-29T08:42:39.233Z"
 }
