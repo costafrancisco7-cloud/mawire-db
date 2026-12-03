@@ -2,30 +2,6 @@
   "version": 1,
   "ruleVersion": "strict-control-v3",
   "filings": {
-    "0001193125-26-424301": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "primary_source_truncated_before_verification",
-      "error": null,
-      "lastAttemptAt": "2026-10-18T11:01:01.203Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001193125-26-424272": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "sec_party_roles_not_proven",
-      "error": null,
-      "lastAttemptAt": "2026-10-18T11:01:02.324Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001185185-26-004814": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "sec_party_roles_not_proven",
-      "error": null,
-      "lastAttemptAt": "2026-10-18T11:01:03.355Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001213900-26-110484": {
       "attempts": 5,
       "status": "needs_review",
@@ -4859,19 +4835,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-045933": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:57.674Z",
+      "lastAttemptAt": "2026-12-03T13:20:01.572Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-045928": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:59.147Z",
+      "lastAttemptAt": "2026-12-03T13:20:02.350Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001493152-26-054653": {
@@ -4883,27 +4859,27 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001437749-26-038465": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:01.028Z",
+      "lastAttemptAt": "2026-12-03T13:20:04.254Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001341004-26-000119": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:01.431Z",
+      "lastAttemptAt": "2026-12-03T13:20:04.628Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-482303": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:01.772Z",
+      "lastAttemptAt": "2026-12-03T13:20:05.024Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-482083": {
@@ -4931,11 +4907,11 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-481016": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:02.396Z",
+      "lastAttemptAt": "2026-12-03T13:20:05.718Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001171843-26-007764": {
@@ -4955,11 +4931,11 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-132876": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:02.835Z",
+      "lastAttemptAt": "2026-12-03T13:20:06.086Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-132611": {
@@ -4979,19 +4955,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-482144": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:04.155Z",
+      "lastAttemptAt": "2026-12-03T13:20:07.409Z",
       "ruleVersion": "strict-control-v3"
     },
     "0000950103-26-018502": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:04.724Z",
+      "lastAttemptAt": "2026-12-03T13:20:07.983Z",
       "ruleVersion": "strict-control-v3"
     },
     "0000019617-26-000411": {
@@ -5011,19 +4987,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-482319": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:48:00.572Z",
+      "lastAttemptAt": "2026-12-03T13:20:03.851Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-133447": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:37.365Z",
+      "lastAttemptAt": "2026-12-03T13:19:58.546Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001580642-26-008005": {
@@ -5075,11 +5051,11 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-125492": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:40.429Z",
+      "lastAttemptAt": "2026-12-03T13:19:58.949Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-125182": {
@@ -5107,19 +5083,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-483096": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:42.820Z",
+      "lastAttemptAt": "2026-12-03T13:19:59.290Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-046407": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:44.066Z",
+      "lastAttemptAt": "2026-12-03T13:19:59.636Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-046400": {
@@ -5171,13 +5147,173 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-133358": {
+      "attempts": 2,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:20:00.632Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001341004-26-000123": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:48.585Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001140361-26-046693": {
       "attempts": 1,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-02T10:47:53.229Z",
+      "lastAttemptAt": "2026-12-03T13:19:48.973Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001628280-26-076564": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:50.082Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001511737-26-000082": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:50.417Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001493152-26-055042": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:50.795Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001493152-26-055020": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:51.108Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001477932-26-007356": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:51.504Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001213900-26-126028": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:51.823Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-485243": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:52.226Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-484371": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:52.724Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-484351": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:53.068Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-484275": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:53.697Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001140361-26-046630": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:54.082Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001140361-26-046472": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:54.483Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001140361-26-046422": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:54.839Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-133875": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:55.171Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-133813": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:55.513Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-133778": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:55.849Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-133774": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:56.207Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-485387": {
+      "attempts": 1,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-03T13:19:56.863Z",
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-02T10:48:04.974Z"
+  "updatedAt": "2026-12-03T13:20:08.233Z"
 }
