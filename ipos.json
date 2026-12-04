@@ -11487,53 +11487,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-d9e41a763edcf01a",
-    "slug": "guerrilla-rf-inc-guer",
-    "name": "Guerrilla RF, Inc. (GUER)",
-    "legalName": "Guerrilla RF, Inc. (GUER)",
-    "sector": "Industrials",
-    "industry": "Semiconductors & Related Devices",
-    "description": null,
-    "headquarters": "2000 PISGAH CHURCH ROAD, GREENSBORO, NC, 27455",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": "$6–$8/share",
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": "Nasdaq",
-    "ticker": "GUER",
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-12-01",
-    "latestUpdateDate": "2026-12-01",
-    "filingType": "S-1",
-    "cik": "1832487",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/guer20261118_s1.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Guerrilla RF, Inc. (GUER) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/guer20261118_s1.htm",
-        "publisher": "SEC",
-        "date": "2026-12-01",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Guerrilla RF, Inc. (GUER) filed S-1 with the SEC on 2026-12-01.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-d23354d122efe3a9",
     "slug": "non-invasive-monitoring-systems-inc-fl-nimu",
     "name": "NON INVASIVE MONITORING SYSTEMS INC /FL/ (NIMU)",
@@ -11684,69 +11637,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-6d58a54408ca2670",
-    "slug": "football-manager-spac-inc-fbll",
-    "name": "Football Manager SPAC Inc. (FBLL)",
-    "legalName": "Football Manager SPAC Inc. (FBLL)",
-    "sector": "Real Estate",
-    "industry": "Blank Checks",
-    "description": null,
-    "headquarters": "VIA BORGONUOVO 4, MILAN, 20121",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": "Nasdaq",
-    "ticker": "FBLL",
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-30",
-    "latestUpdateDate": "2026-11-30",
-    "filingType": "S-1",
-    "cik": "2133939",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Football Manager SPAC Inc. (FBLL) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm",
-        "publisher": "SEC",
-        "date": "2026-11-30",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Football Manager SPAC Inc. (FBLL) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm",
-        "publisher": "SEC",
-        "date": "2026-10-29",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Football Manager SPAC Inc. S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926106403/tmb-20260910xs1.htm",
-        "publisher": "SEC",
-        "date": "2026-09-09",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Football Manager SPAC Inc. (FBLL) filed S-1 with the SEC on 2026-11-30.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-90add8480d222eac",
     "slug": "gravity-acquisition-corp-gvac",
     "name": "Gravity Acquisition Corp. (GVAC)",
@@ -11865,61 +11755,6 @@
       }
     ],
     "notes": "Atrium Therapeutics, Inc. (RNA) filed S-1 with the SEC on 2026-11-27.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-4eca7017aa025284",
-    "slug": "b-and-t-global-holding-ltd",
-    "name": "B & T Global Holding Ltd.",
-    "legalName": "B & T Global Holding Ltd.",
-    "sector": "Consumer",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-27",
-    "latestUpdateDate": "2026-11-27",
-    "filingType": "F-1",
-    "cik": "2156248",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "B & T Global Holding Ltd. F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-11-27",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "B & T Global Holding Ltd. F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226051984/formf-1.htm",
-        "publisher": "SEC",
-        "date": "2026-11-16",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "B & T Global Holding Ltd. filed F-1 with the SEC on 2026-11-27.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -12415,85 +12250,6 @@
       }
     ],
     "notes": "CSTS Enterprises Inc. filed S-1 with the SEC on 2026-11-25.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-cf6ef4c5cd3fb2ff",
-    "slug": "darkpulse-inc-dpls",
-    "name": "DarkPulse, Inc. (DPLS)",
-    "legalName": "DarkPulse, Inc. (DPLS)",
-    "sector": "Technology",
-    "industry": "Services-Prepackaged Software",
-    "description": null,
-    "headquarters": "2325 E CAMELBACK RD, SUITE 400, PHOENIX, AZ, 85016",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": "OTC",
-    "ticker": "DPLS",
-    "expected": null,
-    "ipoDate": "2025-05-02",
-    "filingDate": "2026-11-25",
-    "latestUpdateDate": "2026-11-25",
-    "filingType": "S-1",
-    "cik": "866439",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/866439/000168316825003059/darkpulse_424b4.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "DarkPulse, Inc. (DPLS) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316825003059/darkpulse_424b4.htm",
-        "publisher": "SEC",
-        "date": "2025-05-02",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "DarkPulse, Inc. (DPLS) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316824008879/darkpulse_424b4.htm",
-        "publisher": "SEC",
-        "date": "2024-12-20",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "DarkPulse, Inc. (DPLS) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/866439/999999999524003849/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2024-12-20",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "DarkPulse, Inc. (DPLS) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316824008790/darkpulse_s1a4.htm",
-        "publisher": "SEC",
-        "date": "2024-12-17",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "DarkPulse, Inc. (DPLS) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826009139/darkpulse_s1.htm",
-        "publisher": "SEC",
-        "date": "2026-11-25",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "DarkPulse, Inc. (DPLS) filed 424B4 with the SEC on 2025-05-02.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -15815,101 +15571,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-d6922ff42659c544",
-    "slug": "lorenzo-developments-inc",
-    "name": "LORENZO DEVELOPMENTS INC.",
-    "legalName": "LORENZO DEVELOPMENTS INC.",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-12",
-    "latestUpdateDate": "2026-11-12",
-    "filingType": "F-1",
-    "cik": "2071166",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "LORENZO DEVELOPMENTS INC. F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm",
-        "publisher": "SEC",
-        "date": "2026-11-12",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026116672/ea0247073-14.htm",
-        "publisher": "SEC",
-        "date": "2026-11-06",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026108318/ea0247073-13.htm",
-        "publisher": "SEC",
-        "date": "2026-10-09",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026018464/ea0247073-11.htm",
-        "publisher": "SEC",
-        "date": "2026-02-19",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026016090/ea0247073-09.htm",
-        "publisher": "SEC",
-        "date": "2026-02-13",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026008745/ea0247073-08.htm",
-        "publisher": "SEC",
-        "date": "2026-01-28",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025095904/ea0247073-06.htm",
-        "publisher": "SEC",
-        "date": "2025-10-03",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "LORENZO DEVELOPMENTS INC. filed F-1 with the SEC on 2026-11-12.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-936910141f8bd13d",
     "slug": "nauticus-robotics-inc-kitt-kittw",
     "name": "Nauticus Robotics, Inc. (KITT, KITTW)",
@@ -17867,7 +17528,7 @@
         "confidence": 1
       },
       {
-        "title": "Unitrend Entertainment Group Ltd (INHI) F-1",
+        "title": "Unitrend Entertainment Group Ltd (INHI) F-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1997950/000121390026046690/ea0273689-05.htm",
         "publisher": "SEC",
         "date": "2026-04-22",
@@ -19173,21 +18834,21 @@
     "name": "New Iceland Arctic Acquisition Corp. (NIAA)",
     "legalName": "New Iceland Arctic Acquisition Corp. (NIAA)",
     "sector": "Real Estate",
-    "industry": null,
+    "industry": "Blank Checks",
     "description": null,
-    "headquarters": null,
+    "headquarters": "190 ELGIN AVENUE, GEORGE TOWN, KY1-9001",
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
     "sharesOffered": null,
     "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
+    "offeringSize": "$104M",
+    "offeringSizeNum": 103780000,
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
+    "exchange": "Nasdaq",
+    "ticker": "NIAA",
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-14",
@@ -19268,21 +18929,21 @@
     "name": "Spring Valley Acquisition Corp. V",
     "legalName": "Spring Valley Acquisition Corp. V",
     "sector": "Real Estate",
-    "industry": null,
+    "industry": "Blank Checks",
     "description": null,
-    "headquarters": null,
+    "headquarters": "4030 MAPLE AVENUE, SUITE 500, DALLAS, TX, 75219",
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
     "sharesOffered": null,
     "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
+    "offeringSize": "$206M",
+    "offeringSizeNum": 205741500,
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
+    "exchange": "Nasdaq",
+    "ticker": "on",
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-14",
@@ -19456,21 +19117,21 @@
     "name": "Hall Chadwick Acquisition Corp II (HCAX)",
     "legalName": "Hall Chadwick Acquisition Corp II (HCAX)",
     "sector": "Real Estate",
-    "industry": null,
+    "industry": "Blank Checks",
     "description": null,
-    "headquarters": null,
+    "headquarters": "HARNEYS FIDUCIARY (CAYMAN) LIMITED, P.O. BOX 10240, GRAND CAYMAN, KY1-1002",
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
     "sharesOffered": null,
     "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
+    "offeringSize": "$207M",
+    "offeringSizeNum": 207100000,
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
+    "exchange": "Nasdaq",
+    "ticker": "HCAX",
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-13",
@@ -22768,6 +22429,69 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-1ec1745730461536",
+    "slug": "btc-digital-ltd-btct",
+    "name": "BTC Digital Ltd. (BTCT)",
+    "legalName": "BTC Digital Ltd. (BTCT)",
+    "sector": "Financial Services",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-09-08",
+    "latestUpdateDate": "2026-09-08",
+    "filingType": "F-1",
+    "cik": "1796514",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026098075/ea0304804-f1a2_btcdigital.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "BTC Digital Ltd. (BTCT) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026098075/ea0304804-f1a2_btcdigital.htm",
+        "publisher": "SEC",
+        "date": "2026-09-08",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "BTC Digital Ltd. (BTCT) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026092955/ea0302960-f1a1_btcdigital.htm",
+        "publisher": "SEC",
+        "date": "2026-08-24",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "BTC Digital Ltd. (BTCT) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026082801/ea0299265-f1_btcdigital.htm",
+        "publisher": "SEC",
+        "date": "2026-07-29",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "BTC Digital Ltd. (BTCT) filed F-1 with the SEC on 2026-09-08.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-07f5ee1def728b20",
     "slug": "albatross-acquisition-corp-atac",
     "name": "Albatross Acquisition Corp (ATAC)",
@@ -23412,6 +23136,53 @@
       }
     ],
     "notes": "La Beaute Inc. filed S-1 with the SEC on 2026-08-31.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-6c84b21a0d874d0a",
+    "slug": "logoom-technologies-inc",
+    "name": "LOGOOM TECHNOLOGIES, INC.",
+    "legalName": "LOGOOM TECHNOLOGIES, INC.",
+    "sector": "Technology",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-08-31",
+    "latestUpdateDate": "2026-08-31",
+    "filingType": "S-1",
+    "cik": "2124913",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2124913/000164033426001434/logoom_s1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "LOGOOM TECHNOLOGIES, INC. S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2124913/000164033426001434/logoom_s1.htm",
+        "publisher": "SEC",
+        "date": "2026-08-31",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "LOGOOM TECHNOLOGIES, INC. filed S-1 with the SEC on 2026-08-31.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -31073,14 +30844,6 @@
         "date": "2026-05-22",
         "type": "filing",
         "confidence": 1
-      },
-      {
-        "title": "Xanadu Quantum Technologies Ltd (XNDU) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2097163/000121390026046889/ea0286890-f1_xanadu.htm",
-        "publisher": "SEC",
-        "date": "2026-04-23",
-        "type": "filing",
-        "confidence": 1
       }
     ],
     "notes": "Xanadu Quantum Technologies Ltd (XNDU) filed F-1 with the SEC on 2026-05-22.",
@@ -31267,6 +31030,53 @@
       }
     ],
     "notes": "Steakholder Foods Ltd. (STKH, MTTCF) filed F-1 with the SEC on 2026-05-18.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-ea9bd29d388d980a",
+    "slug": "coinshares-plc-cshr-cshrw",
+    "name": "CoinShares PLC (CSHR, CSHRW)",
+    "legalName": "CoinShares PLC (CSHR, CSHRW)",
+    "sector": "Financial Services",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-05-15",
+    "latestUpdateDate": "2026-05-15",
+    "filingType": "F-1",
+    "cik": "2087587",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2087587/000121390026057731/ea0290495-01.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "CoinShares PLC (CSHR, CSHRW) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2087587/000121390026057731/ea0290495-01.htm",
+        "publisher": "SEC",
+        "date": "2026-05-15",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "CoinShares PLC (CSHR, CSHRW) filed F-1 with the SEC on 2026-05-15.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -42775,53 +42585,6 @@
       }
     ],
     "notes": "BoluoC Acquisition Corp (LBKX) filed S-1 with the SEC on 2025-09-30.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-de1571a9cdb9f4e2",
-    "slug": "future-fintech-group-inc-ftft",
-    "name": "Future FinTech Group Inc. (FTFT)",
-    "legalName": "Future FinTech Group Inc. (FTFT)",
-    "sector": "Technology",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2025-09-30",
-    "latestUpdateDate": "2025-09-30",
-    "filingType": "S-1",
-    "cik": "1066923",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Future FinTech Group Inc. (FTFT) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390025094039/ea0259092-s1_future.htm",
-        "publisher": "SEC",
-        "date": "2025-09-30",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Future FinTech Group Inc. (FTFT) filed S-1 with the SEC on 2025-09-30.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -86739,6 +86502,85 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-6d58a54408ca2670",
+    "slug": "football-manager-spac-inc-fbll",
+    "name": "Football Manager SPAC Inc. (FBLL)",
+    "legalName": "Football Manager SPAC Inc. (FBLL)",
+    "sector": "Real Estate",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-04",
+    "filingDate": "2026-12-04",
+    "latestUpdateDate": "2026-12-04",
+    "filingType": "424B4",
+    "cik": "2133939",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Football Manager SPAC Inc. (FBLL) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm",
+        "publisher": "SEC",
+        "date": "2026-12-04",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Football Manager SPAC Inc. (FBLL) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133939/999999999526003686/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Football Manager SPAC Inc. (FBLL) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm",
+        "publisher": "SEC",
+        "date": "2026-11-30",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Football Manager SPAC Inc. (FBLL) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm",
+        "publisher": "SEC",
+        "date": "2026-10-29",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Football Manager SPAC Inc. S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926106403/tmb-20260910xs1.htm",
+        "publisher": "SEC",
+        "date": "2026-09-09",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Football Manager SPAC Inc. (FBLL) filed 424B4 with the SEC on 2026-12-04.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-dcb7d070c08e45e6",
     "slug": "alaska-silver-corp-wamff",
     "name": "Alaska Silver Corp. (WAMFF)",
@@ -86897,6 +86739,101 @@
       }
     ],
     "notes": "Aptevo Therapeutics Inc. (APVO) filed 424B4 with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-83c1d6926b6ea641",
+    "slug": "bioaffinity-technologies-inc-biaf-biafw",
+    "name": "bioAffinity Technologies, Inc. (BIAF, BIAFW)",
+    "legalName": "bioAffinity Technologies, Inc. (BIAF, BIAFW)",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-03",
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1712762",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-11-27",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
+        "publisher": "SEC",
+        "date": "2026-11-25",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
+        "publisher": "SEC",
+        "date": "2026-11-20",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226029206/form424b4.htm",
+        "publisher": "SEC",
+        "date": "2026-06-18",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226028877/forms-1a.htm",
+        "publisher": "SEC",
+        "date": "2026-06-16",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315225016338/form424b4.htm",
+        "publisher": "SEC",
+        "date": "2025-09-30",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "bioAffinity Technologies, Inc. (BIAF, BIAFW) filed EFFECT with the SEC on 2026-12-03.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -87150,6 +87087,61 @@
       }
     ],
     "notes": "Reformation Inc. (REF) filed 424B4 with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-685da0c518ad6b25",
+    "slug": "silicon-valley-acquisition-corp-svaq-svaqu-svaqw",
+    "name": "Silicon Valley Acquisition Corp. (SVAQ, SVAQU, SVAQW)",
+    "legalName": "Silicon Valley Acquisition Corp. (SVAQ, SVAQU, SVAQW)",
+    "sector": "Technology",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-03",
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2085659",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2085659/999999999526003689/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Silicon Valley Acquisition Corp. (SVAQ, SVAQU, SVAQW) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2085659/999999999526003689/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Silicon Valley Acquisition Corp. (SVAQ) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390025125489/ea0256687-05.htm",
+        "publisher": "SEC",
+        "date": "2025-12-23",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Silicon Valley Acquisition Corp. (SVAQ, SVAQU, SVAQW) filed EFFECT with the SEC on 2026-12-03.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -88375,93 +88367,6 @@
       }
     ],
     "notes": "AUDDIA INC. (AUUD) filed S-1 with the SEC on 2026-11-27.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-83c1d6926b6ea641",
-    "slug": "bioaffinity-technologies-inc-biaf-biafw",
-    "name": "bioAffinity Technologies, Inc. (BIAF, BIAFW)",
-    "legalName": "bioAffinity Technologies, Inc. (BIAF, BIAFW)",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": "2026-11-27",
-    "filingDate": "2026-11-27",
-    "latestUpdateDate": "2026-11-27",
-    "filingType": "EFFECT",
-    "cik": "1712762",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-11-27",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226054208/forms-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-11-25",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226053519/forms-1.htm",
-        "publisher": "SEC",
-        "date": "2026-11-20",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226029206/form424b4.htm",
-        "publisher": "SEC",
-        "date": "2026-06-18",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226028877/forms-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-06-16",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "bioAffinity Technologies, Inc. (BIAF, BIAFW) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315225016338/form424b4.htm",
-        "publisher": "SEC",
-        "date": "2025-09-30",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "bioAffinity Technologies, Inc. (BIAF, BIAFW) filed EFFECT with the SEC on 2026-11-27.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -96653,14 +96558,6 @@
         "date": "2026-09-22",
         "type": "filing",
         "confidence": 1
-      },
-      {
-        "title": "Black Hawk Acquisition Corp (BKHA, BKHAR, BKHAU) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2000775/999999999526002988/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
       }
     ],
     "notes": "Black Hawk Acquisition Corp (BKHA, BKHAR, BKHAU) filed 424B4 with the SEC on 2026-09-22.",
@@ -96706,14 +96603,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2109823/000121390026101599/ea0286599-08.htm",
         "publisher": "SEC",
         "date": "2026-09-21",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Leader's Advantage Acquisition Corp. (LEDR) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2109823/999999999526002990/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
         "type": "filing",
         "confidence": 1
       },
@@ -96781,14 +96670,6 @@
         "confidence": 1
       },
       {
-        "title": "Orion180 Insurance Group Inc. (OIG) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2124472/999999999526002992/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
         "title": "Orion180 Insurance Group Inc. S-1",
         "url": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026061012/orion180-sx1a.htm",
         "publisher": "SEC",
@@ -96848,14 +96729,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm",
         "publisher": "SEC",
         "date": "2026-09-18",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Electra Therapeutics, Inc. (ETRA) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2088082/999999999526002994/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
         "type": "filing",
         "confidence": 1
       },
@@ -99038,7 +98911,7 @@
         "confidence": 1
       },
       {
-        "title": "Optimi Health Corp. (OPTH, OPTHF) F-1",
+        "title": "Optimi Health Corp. (OPTH, OPTHF) F-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/2027329/000119312526173667/d43258df1a.htm",
         "publisher": "SEC",
         "date": "2026-04-23",
@@ -99445,14 +99318,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2101240/000121390026054670/ea0268485-06.htm",
         "publisher": "SEC",
         "date": "2026-05-12",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "SunScout Holding Ltd F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2101240/000121390026046656/ea0268485-04.htm",
-        "publisher": "SEC",
-        "date": "2026-04-22",
         "type": "filing",
         "confidence": 1
       }
@@ -116000,53 +115865,6 @@
       }
     ],
     "notes": "INVO Fertility, Inc. (IVF) filed 424B4 with the SEC on 2025-12-31.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-685da0c518ad6b25",
-    "slug": "silicon-valley-acquisition-corp-svaq",
-    "name": "Silicon Valley Acquisition Corp. (SVAQ)",
-    "legalName": "Silicon Valley Acquisition Corp. (SVAQ)",
-    "sector": "Real Estate",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": "2025-12-23",
-    "filingDate": "2025-12-23",
-    "latestUpdateDate": "2025-12-23",
-    "filingType": "424B4",
-    "cik": "2085659",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2085659/000121390025125489/ea0256687-05.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Silicon Valley Acquisition Corp. (SVAQ) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390025125489/ea0256687-05.htm",
-        "publisher": "SEC",
-        "date": "2025-12-23",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Silicon Valley Acquisition Corp. (SVAQ) filed 424B4 with the SEC on 2025-12-23.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -174546,6 +174364,666 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-4eca7017aa025284",
+    "slug": "b-and-t-global-holding-ltd",
+    "name": "B & T Global Holding Ltd.",
+    "legalName": "B & T Global Holding Ltd.",
+    "sector": "Consumer",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2156248",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2156248/999999999526003692/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "B & T Global Holding Ltd. EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2156248/999999999526003692/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "B & T Global Holding Ltd. F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm",
+        "publisher": "SEC",
+        "date": "2026-11-27",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "B & T Global Holding Ltd. F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226051984/formf-1.htm",
+        "publisher": "SEC",
+        "date": "2026-11-16",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "B & T Global Holding Ltd. filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-5d631dac06f5cc90",
+    "slug": "bnb-standard-corp-bnc-bncww-bncwz",
+    "name": "BNB Standard Corp (BNC, BNCWW, BNCWZ)",
+    "legalName": "BNB Standard Corp (BNC, BNCWW, BNCWZ)",
+    "sector": "Financial Services",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1482541",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1482541/999999999526003685/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "BNB Standard Corp (BNC, BNCWW, BNCWZ) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1482541/999999999526003685/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "BNB Standard Corp (BNC, BNCWW, BNCWZ) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1482541/999999999526003430/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-11-04",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "BNB Standard Corp (BNC, BNCWW, BNCWZ) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-cf6ef4c5cd3fb2ff",
+    "slug": "darkpulse-inc-dpls",
+    "name": "DarkPulse, Inc. (DPLS)",
+    "legalName": "DarkPulse, Inc. (DPLS)",
+    "sector": "Technology",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "866439",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/866439/999999999526003697/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "DarkPulse, Inc. (DPLS) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/866439/999999999526003697/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "DarkPulse, Inc. (DPLS) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826009139/darkpulse_s1.htm",
+        "publisher": "SEC",
+        "date": "2026-11-25",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "DarkPulse, Inc. (DPLS) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-f9262b98e5cd28be",
+    "slug": "energy-transfer-lp-et-et-pi",
+    "name": "Energy Transfer LP (ET, ET-PI)",
+    "legalName": "Energy Transfer LP (ET, ET-PI)",
+    "sector": "Energy",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1276187",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1276187/999999999526003694/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Energy Transfer LP (ET, ET-PI) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1276187/999999999526003694/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Energy Transfer LP (ET, ET-PI) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-28197bead7a3c8e0",
+    "slug": "frontview-reit-inc-fvr",
+    "name": "FrontView REIT, Inc. (FVR)",
+    "legalName": "FrontView REIT, Inc. (FVR)",
+    "sector": "Real Estate",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1988494",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1988494/999999999526003695/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "FrontView REIT, Inc. (FVR) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1988494/999999999526003695/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "FrontView REIT, Inc. (FVR) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-e92c1ecc867ed3e2",
+    "slug": "ft-13417",
+    "name": "FT 13417",
+    "legalName": "FT 13417",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2155470",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2155470/999999999526003690/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "FT 13417 EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2155470/999999999526003690/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "FT 13417 filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-a8afb0e608fc2108",
+    "slug": "ft-13418",
+    "name": "FT 13418",
+    "legalName": "FT 13418",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2155473",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2155473/999999999526003691/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "FT 13418 EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2155473/999999999526003691/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "FT 13418 filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-de1571a9cdb9f4e2",
+    "slug": "future-fintech-group-inc-ftft",
+    "name": "Future FinTech Group Inc. (FTFT)",
+    "legalName": "Future FinTech Group Inc. (FTFT)",
+    "sector": "Technology",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1066923",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Future FinTech Group Inc. (FTFT) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1066923/999999999526003693/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Future FinTech Group Inc. (FTFT) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-d9e41a763edcf01a",
+    "slug": "guerrilla-rf-inc-guer",
+    "name": "Guerrilla RF, Inc. (GUER)",
+    "legalName": "Guerrilla RF, Inc. (GUER)",
+    "sector": "Industrials",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1832487",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1832487/999999999526003698/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Guerrilla RF, Inc. (GUER) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1832487/999999999526003698/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Guerrilla RF, Inc. (GUER) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/guer20261118_s1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-01",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Guerrilla RF, Inc. (GUER) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-d6922ff42659c544",
+    "slug": "lorenzo-developments-inc",
+    "name": "LORENZO DEVELOPMENTS INC.",
+    "legalName": "LORENZO DEVELOPMENTS INC.",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2071166",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2071166/999999999526003684/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "LORENZO DEVELOPMENTS INC. EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/999999999526003684/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm",
+        "publisher": "SEC",
+        "date": "2026-11-12",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026116672/ea0247073-14.htm",
+        "publisher": "SEC",
+        "date": "2026-11-06",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026108318/ea0247073-13.htm",
+        "publisher": "SEC",
+        "date": "2026-10-09",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026018464/ea0247073-11.htm",
+        "publisher": "SEC",
+        "date": "2026-02-19",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026016090/ea0247073-09.htm",
+        "publisher": "SEC",
+        "date": "2026-02-13",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026008745/ea0247073-08.htm",
+        "publisher": "SEC",
+        "date": "2026-01-28",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "LORENZO DEVELOPMENTS INC. (LCDC) F-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025095904/ea0247073-06.htm",
+        "publisher": "SEC",
+        "date": "2025-10-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "LORENZO DEVELOPMENTS INC. filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-c19f9649de6c11af",
+    "slug": "smarttrust-772",
+    "name": "SmartTrust 772",
+    "legalName": "SmartTrust 772",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "2062975",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2062975/999999999526003687/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "SmartTrust 772 EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2062975/999999999526003687/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "SmartTrust 772 filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-4f30927b531775cd",
+    "slug": "valor-energy-inc-vai",
+    "name": "Valor Energy Inc (VAI)",
+    "legalName": "Valor Energy Inc (VAI)",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "unknown",
+    "statusLabel": "Needs verification",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-03",
+    "latestUpdateDate": "2026-12-03",
+    "filingType": "EFFECT",
+    "cik": "1711012",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1711012/999999999526003688/primary_doc.xml",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Valor Energy Inc (VAI) EFFECT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1711012/999999999526003688/primary_doc.xml",
+        "publisher": "SEC",
+        "date": "2026-12-03",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Valor Energy Inc (VAI) filed EFFECT with the SEC on 2026-12-03.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-72c34a5ad31966ea",
     "slug": "biovie-inc-bivi-biviw",
     "name": "BIOVIE INC. (BIVI, BIVIW)",
@@ -183026,53 +183504,6 @@
       }
     ],
     "notes": "AIR INDUSTRIES GROUP (AIRI) filed EFFECT with the SEC on 2026-11-04.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-5d631dac06f5cc90",
-    "slug": "bnb-standard-corp-bnc-bncww-bncwz",
-    "name": "BNB Standard Corp (BNC, BNCWW, BNCWZ)",
-    "legalName": "BNB Standard Corp (BNC, BNCWW, BNCWZ)",
-    "sector": "Financial Services",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-04",
-    "latestUpdateDate": "2026-11-04",
-    "filingType": "EFFECT",
-    "cik": "1482541",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1482541/999999999526003430/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "BNB Standard Corp (BNC, BNCWW, BNCWZ) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1482541/999999999526003430/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-11-04",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "BNB Standard Corp (BNC, BNCWW, BNCWZ) filed EFFECT with the SEC on 2026-11-04.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -197539,14 +197970,6 @@
         "date": "2026-09-21",
         "type": "filing",
         "confidence": 1
-      },
-      {
-        "title": "Baosheng Media Group Holdings Ltd (BAOS) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1811216/999999999526002997/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
       }
     ],
     "notes": "Baosheng Media Group Holdings Ltd (BAOS) filed EFFECT with the SEC on 2026-09-21.",
@@ -198233,77 +198656,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-1ec1745730461536",
-    "slug": "btc-digital-ltd-btct",
-    "name": "BTC Digital Ltd. (BTCT)",
-    "legalName": "BTC Digital Ltd. (BTCT)",
-    "sector": "Financial Services",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-09-17",
-    "latestUpdateDate": "2026-09-17",
-    "filingType": "EFFECT",
-    "cik": "1796514",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1796514/999999999526002991/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "BTC Digital Ltd. (BTCT) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1796514/999999999526002991/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "BTC Digital Ltd. (BTCT) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026098075/ea0304804-f1a2_btcdigital.htm",
-        "publisher": "SEC",
-        "date": "2026-09-08",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "BTC Digital Ltd. (BTCT) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026092955/ea0302960-f1a1_btcdigital.htm",
-        "publisher": "SEC",
-        "date": "2026-08-24",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "BTC Digital Ltd. (BTCT) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1796514/000121390026082801/ea0299265-f1_btcdigital.htm",
-        "publisher": "SEC",
-        "date": "2026-07-29",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "BTC Digital Ltd. (BTCT) filed EFFECT with the SEC on 2026-09-17.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-bc3cb930459984d2",
     "slug": "cdt-equity-inc-cdt-cdttw",
     "name": "CDT Equity Inc. (CDT, CDTTW)",
@@ -198351,116 +198703,6 @@
       }
     ],
     "notes": "CDT Equity Inc. (CDT, CDTTW) filed EFFECT with the SEC on 2026-09-17.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-ea9bd29d388d980a",
-    "slug": "coinshares-plc-cshr-cshrw",
-    "name": "CoinShares PLC (CSHR, CSHRW)",
-    "legalName": "CoinShares PLC (CSHR, CSHRW)",
-    "sector": "Financial Services",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-09-17",
-    "latestUpdateDate": "2026-09-17",
-    "filingType": "EFFECT",
-    "cik": "2087587",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2087587/999999999526002989/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "CoinShares PLC (CSHR, CSHRW) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2087587/999999999526002989/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "CoinShares PLC (CSHR, CSHRW) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2087587/000121390026057731/ea0290495-01.htm",
-        "publisher": "SEC",
-        "date": "2026-05-15",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "CoinShares PLC (CSHR, CSHRW) filed EFFECT with the SEC on 2026-09-17.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-6c84b21a0d874d0a",
-    "slug": "logoom-technologies-inc",
-    "name": "LOGOOM TECHNOLOGIES, INC.",
-    "legalName": "LOGOOM TECHNOLOGIES, INC.",
-    "sector": "Technology",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-09-17",
-    "latestUpdateDate": "2026-09-17",
-    "filingType": "EFFECT",
-    "cik": "2124913",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2124913/999999999526002995/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "LOGOOM TECHNOLOGIES, INC. EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/2124913/999999999526002995/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-09-17",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "LOGOOM TECHNOLOGIES, INC. S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2124913/000164033426001434/logoom_s1.htm",
-        "publisher": "SEC",
-        "date": "2026-08-31",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "LOGOOM TECHNOLOGIES, INC. filed EFFECT with the SEC on 2026-09-17.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -209346,53 +209588,6 @@
       }
     ],
     "notes": "BAWAG Group AG/ADR (BAWAY, BWAGF) filed EFFECT with the SEC on 2026-07-27.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-f9262b98e5cd28be",
-    "slug": "energy-transfer-lp-et-et-pi",
-    "name": "Energy Transfer LP (ET, ET-PI)",
-    "legalName": "Energy Transfer LP (ET, ET-PI)",
-    "sector": "Energy",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-07-27",
-    "latestUpdateDate": "2026-07-27",
-    "filingType": "EFFECT",
-    "cik": "1276187",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1276187/999999999526002452/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Energy Transfer LP (ET, ET-PI) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1276187/999999999526002452/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2026-07-27",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Energy Transfer LP (ET, ET-PI) filed EFFECT with the SEC on 2026-07-27.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -235147,53 +235342,6 @@
       }
     ],
     "notes": "Fortress Biotech, Inc. (FBIO, FBIOP) filed EFFECT with the SEC on 2025-12-17.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-28197bead7a3c8e0",
-    "slug": "frontview-reit-inc-fvr",
-    "name": "FrontView REIT, Inc. (FVR)",
-    "legalName": "FrontView REIT, Inc. (FVR)",
-    "sector": "Real Estate",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "unknown",
-    "statusLabel": "Needs verification",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2025-12-17",
-    "latestUpdateDate": "2025-12-17",
-    "filingType": "EFFECT",
-    "cik": "1988494",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1988494/999999999525003810/primary_doc.xml",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "FrontView REIT, Inc. (FVR) EFFECT",
-        "url": "https://www.sec.gov/Archives/edgar/data/1988494/999999999525003810/primary_doc.xml",
-        "publisher": "SEC",
-        "date": "2025-12-17",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "FrontView REIT, Inc. (FVR) filed EFFECT with the SEC on 2025-12-17.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
