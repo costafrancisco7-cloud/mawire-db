@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T07:27:01.239Z",
+  "generatedAt": "2026-12-06T17:04:53.173Z",
   "mode": "file-backed-sec",
   "ruleVersion": "strict-control-v3",
   "lookbackDays": 3,
   "maxDocumentBytes": 12582912,
   "processedThisRun": {
-    "queued": 7,
+    "queued": 6,
     "verified": 0,
     "rejected": 0,
-    "needs_review": 7,
+    "needs_review": 6,
     "errors": 0,
     "duplicates": 0
   },
