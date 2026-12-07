@@ -58,62 +58,6 @@
       "lastAttemptAt": "2026-10-24T07:16:07.097Z",
       "ruleVersion": "strict-control-v3"
     },
-    "0001628280-26-066900": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:26.632Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001520138-26-000434": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:27.021Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001287032-26-000294": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:27.742Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-111750": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "party_not_confirmed_in_primary_source",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:28.173Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001213900-26-111703": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:28.482Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001140361-26-040531": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:28.846Z",
-      "ruleVersion": "strict-control-v3"
-    },
-    "0001140361-26-040512": {
-      "attempts": 1,
-      "status": "rejected",
-      "reasonCode": "unresolved_or_invalid_parties",
-      "error": null,
-      "lastAttemptAt": "2026-10-22T23:21:29.424Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001437749-26-033335": {
       "attempts": 1,
       "status": "rejected",
@@ -4851,5 +4795,5 @@
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-06T23:19:21.294Z"
+  "updatedAt": "2026-12-07T08:01:17.321Z"
 }
