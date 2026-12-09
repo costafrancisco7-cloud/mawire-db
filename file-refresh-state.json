@@ -2,14 +2,6 @@
   "version": 1,
   "ruleVersion": "strict-control-v3",
   "filings": {
-    "0001213900-26-111830": {
-      "attempts": 5,
-      "status": "needs_review",
-      "reasonCode": "primary_source_truncated_before_verification",
-      "error": null,
-      "lastAttemptAt": "2026-10-25T01:08:01.998Z",
-      "ruleVersion": "strict-control-v3"
-    },
     "0001185185-26-004976": {
       "attempts": 5,
       "status": "needs_review",
@@ -4595,19 +4587,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-127269": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:52.303Z",
+      "lastAttemptAt": "2026-12-09T05:40:20.007Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-489861": {
-      "attempts": 3,
+      "attempts": 4,
       "status": "needs_review",
       "reasonCode": "primary_source_truncated_before_verification",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:23:00.123Z",
+      "lastAttemptAt": "2026-12-09T05:40:22.041Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-489852": {
@@ -4635,11 +4627,11 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-135286": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:46.978Z",
+      "lastAttemptAt": "2026-12-09T05:40:17.517Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001104659-26-135272": {
@@ -4651,19 +4643,19 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-489943": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:37.022Z",
+      "lastAttemptAt": "2026-12-09T05:40:06.879Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001213900-26-127434": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:38.066Z",
+      "lastAttemptAt": "2026-12-09T05:40:09.137Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001193125-26-490351": {
@@ -4683,21 +4675,109 @@
       "ruleVersion": "strict-control-v3"
     },
     "0001683168-26-009343": {
-      "attempts": 1,
+      "attempts": 2,
       "status": "needs_review",
       "reasonCode": "verified_result_failed_publication_invariants",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:41.211Z",
+      "lastAttemptAt": "2026-12-09T05:40:12.841Z",
       "ruleVersion": "strict-control-v3"
     },
     "0001140361-26-047296": {
+      "attempts": 2,
+      "status": "needs_review",
+      "reasonCode": "sec_party_roles_not_proven",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:16.948Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001654954-26-010443": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:07.331Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001493152-26-055871": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:07.690Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001493152-26-055859": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:08.292Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001341004-26-000126": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:08.683Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-491135": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:09.695Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-491068": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:10.209Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001193125-26-491061": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:10.604Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-135636": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:11.114Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001104659-26-135607": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:11.572Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001213900-26-127706": {
       "attempts": 1,
       "status": "needs_review",
       "reasonCode": "sec_party_roles_not_proven",
       "error": null,
-      "lastAttemptAt": "2026-12-08T20:22:45.617Z",
+      "lastAttemptAt": "2026-12-09T05:40:14.233Z",
+      "ruleVersion": "strict-control-v3"
+    },
+    "0001185185-26-005875": {
+      "attempts": 1,
+      "status": "rejected",
+      "reasonCode": "unresolved_or_invalid_parties",
+      "error": null,
+      "lastAttemptAt": "2026-12-09T05:40:15.844Z",
       "ruleVersion": "strict-control-v3"
     }
   },
-  "updatedAt": "2026-12-08T20:23:00.373Z"
+  "updatedAt": "2026-12-09T05:40:22.291Z"
 }
