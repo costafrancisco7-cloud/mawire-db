@@ -1,5 +1,60 @@
 [
   {
+    "id": "ipo-d4b51b759eccd8fd",
+    "slug": "mobbquest-inc",
+    "name": "MobbQuest Inc.",
+    "legalName": "MobbQuest Inc.",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "amended",
+    "statusLabel": "Amended",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-07-30",
+    "latestUpdateDate": "2026-07-30",
+    "filingType": "S-1/A",
+    "cik": "2109817",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000008/mobq_s1a.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "MobbQuest Inc. S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000008/mobq_s1a.htm",
+        "publisher": "SEC",
+        "date": "2026-07-30",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "MobbQuest Inc. S-1/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000006/mobq_s1a.htm",
+        "publisher": "SEC",
+        "date": "2026-06-25",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "MobbQuest Inc. filed S-1/A with the SEC on 2026-07-30.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-9ccea6c9ff48570a",
     "slug": "spin-ai-inc",
     "name": "Spin AI Inc.",
@@ -773,14 +828,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000009/s1a2bravalo_corp.htm",
         "publisher": "SEC",
         "date": "2026-06-11",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Bravalo Corp S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000007/s1a1bravalo_corp.htm",
-        "publisher": "SEC",
-        "date": "2026-05-11",
         "type": "filing",
         "confidence": 1
       }
@@ -10927,6 +10974,265 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-7580343bf68c18ad",
+    "slug": "american-barrick-gold-corp-abgc",
+    "name": "American Barrick Gold Corp (ABGC)",
+    "legalName": "American Barrick Gold Corp (ABGC)",
+    "sector": "Other",
+    "industry": "Gold and Silver Ores",
+    "description": null,
+    "headquarters": "2270 CORPORATE CIRCLE, SUITE 100, HENDERSON, NV, 89074",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "NYSE",
+    "ticker": "ABGC",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "2162540",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "American Barrick Gold Corp (ABGC) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "American Barrick Gold Corp S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm",
+        "publisher": "SEC",
+        "date": "2026-11-10",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "American Barrick Gold Corp (ABGC) filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-e0713530e73cec7e",
+    "slug": "graniteshares-platinum-trust-pltm",
+    "name": "GraniteShares Platinum Trust (PLTM)",
+    "legalName": "GraniteShares Platinum Trust (PLTM)",
+    "sector": "Financial Services",
+    "industry": "Commodity Contracts Brokers & Dealers",
+    "description": null,
+    "headquarters": "250 BROADWAY, 24TH FLOOR, NEW YORK, NY, 10007",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "NYSE",
+    "ticker": "PLTM",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "1690842",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690842/000149315226056354/forms-1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "GraniteShares Platinum Trust (PLTM) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315226056354/forms-1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "GraniteShares Platinum Trust (PLTM) filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-7baf10c65a67796f",
+    "slug": "ja-lika-corp",
+    "name": "Ja-Lika Corp",
+    "legalName": "Ja-Lika Corp",
+    "sector": "Technology",
+    "industry": "Services-Computer Programming Services",
+    "description": null,
+    "headquarters": "1309 COFFEEN AVENUE STE 1200, SHERIDAN, WY, 82801",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": null,
+    "ticker": "market",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "2158764",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Ja-Lika Corp S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Ja-Lika Corp S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm",
+        "publisher": "SEC",
+        "date": "2026-11-02",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Ja-Lika Corp filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-1af2b3c133511291",
+    "slug": "keysavings-bancorp-inc",
+    "name": "KeySavings Bancorp, Inc.",
+    "legalName": "KeySavings Bancorp, Inc.",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": "811 EAST GRAND AVENUE, WISCONSIN RAPIDS, WI, 54494",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "Nasdaq",
+    "ticker": "Exchan",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "2168935",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/tm2631312d1_s1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "KeySavings Bancorp, Inc. S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/tm2631312d1_s1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "KeySavings Bancorp, Inc. filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-b1e330e6dd48a5ce",
+    "slug": "laris-growth-acquisition-corp-lars",
+    "name": "Laris Growth Acquisition Corp. (LARS)",
+    "legalName": "Laris Growth Acquisition Corp. (LARS)",
+    "sector": "Real Estate",
+    "industry": "Blank Checks",
+    "description": null,
+    "headquarters": "SUITE 210, 2ND FLOOR, WINDWARD III, REGATTA OFFICE PARK, GRAND CAYMAN, KY1-1106",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": "$156M",
+    "offeringSizeNum": 156050000,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": "Nasdaq",
+    "ticker": "LARS",
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "2140589",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Laris Growth Acquisition Corp. (LARS) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Laris Growth Acquisition Corp. (LARS) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm",
+        "publisher": "SEC",
+        "date": "2026-09-30",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Laris Growth Acquisition Corp. (LARS) filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-d9a161bc150aaba7",
     "slug": "starton-holdings-inc",
     "name": "Starton Holdings, Inc.",
@@ -10995,15 +11301,62 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:19.144Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-4b895355a27dca0d",
+    "slug": "tailored-brands-inc-de",
+    "name": "Tailored Brands, Inc. / DE",
+    "legalName": "Tailored Brands, Inc. / DE",
+    "sector": "Consumer",
+    "industry": "Retail-Apparel & Accessory Stores",
+    "description": null,
+    "headquarters": "530 7TH AVE, 7TH FLOOR, NEW YORK, NY, 10018",
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "filed",
+    "statusLabel": "Filed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": null,
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "2045151",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Tailored Brands, Inc. / DE S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Tailored Brands, Inc. / DE (MENW) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm",
+        "publisher": "SEC",
+        "date": "2026-08-31",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Tailored Brands, Inc. / DE filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-24499d16d3489a7b",
@@ -11050,15 +11403,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:19.298Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7bd1930b53d329b0",
@@ -11105,17 +11450,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:24.377Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-77e74b58526bfc31",
@@ -11210,15 +11545,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:24.789Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b044f0b5621d023a",
@@ -11273,15 +11600,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:25.005Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2bee61d5cdf4fdf0",
@@ -11360,15 +11679,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:25.372Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-45360a46bbf48b74",
@@ -11431,15 +11742,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:25.658Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1b25101683f7c156",
@@ -11502,15 +11805,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:25.708Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d0506cd982dfb055",
@@ -11597,15 +11892,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:25.934Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-abbe32b1c49d735f",
@@ -11652,15 +11939,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:26.260Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9d50ab8f4ea902c6",
@@ -11715,15 +11994,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:26.789Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1fe940b6d80e4354",
@@ -11802,15 +12073,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:27.342Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-697cf5c11b6a0a44",
@@ -11865,15 +12128,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:27.432Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bfc33486ead14f02",
@@ -11920,15 +12175,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:27.478Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0b247a45a6541353",
@@ -11975,15 +12222,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:27.590Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-471763181a4a7d72",
@@ -12046,15 +12285,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.016Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4a344174d6f9a1df",
@@ -12125,15 +12356,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.108Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b54beed03344bb45",
@@ -12196,15 +12419,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.251Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a82edfb4e0be84c8",
@@ -12275,15 +12490,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.310Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-f776662102a3a2e1",
@@ -12370,15 +12577,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.593Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-11d1b6fd6ce5552c",
@@ -12433,15 +12632,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:28.635Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e0a12480488ce90e",
@@ -12536,15 +12727,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:29.529Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-6ad34a37dfce710b",
@@ -12615,15 +12798,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:29.841Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-768de750cef64281",
@@ -12733,15 +12908,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.198Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a369e275c7d8af0e",
@@ -12788,15 +12955,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.250Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-023faf9ff263e6a9",
@@ -12843,15 +13002,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.432Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c1113acda538057c",
@@ -12898,15 +13049,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.543Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0c4009055f43d9aa",
@@ -12953,15 +13096,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.688Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-70a7d34ae06a4549",
@@ -13048,15 +13183,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:30.952Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-28b919139026f447",
@@ -13143,15 +13270,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:31.055Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9de047ee1fafd848",
@@ -13198,15 +13317,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:31.147Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-64bf53cd6f83c5e2",
@@ -13261,15 +13372,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:31.398Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2e6f0cbcc41fe657",
@@ -13332,15 +13435,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:31.461Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ff4ae475ff6c213b",
@@ -13395,15 +13490,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:31.913Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d23354d122efe3a9",
@@ -13498,15 +13585,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:32.649Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-15f4f098e2aad613",
@@ -13561,15 +13640,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:32.721Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-90add8480d222eac",
@@ -13648,15 +13719,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:33.181Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0330d46b0de06dde",
@@ -13703,15 +13766,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:33.439Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2908098f405000e8",
@@ -13758,15 +13813,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:33.632Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1ad5d337a74d65da",
@@ -13821,15 +13868,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:33.879Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-26e8702486530685",
@@ -13884,15 +13923,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:34.289Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-f8a9daf0a291a325",
@@ -13963,15 +13994,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:34.692Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7b8c62cd11ab83de",
@@ -14018,15 +14041,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:34.947Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3f04e5a2728fb351",
@@ -14097,15 +14112,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:34.978Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3647c58c2cd3b1d2",
@@ -14160,15 +14167,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:35.715Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fd450a122fb3e48f",
@@ -14215,15 +14214,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:35.836Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-69383b8d81ca18f8",
@@ -14278,15 +14269,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:36.235Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7138aa938f4ddd77",
@@ -14333,15 +14316,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:36.374Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a3cbcba94e301010",
@@ -14404,15 +14379,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:36.764Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7e655879f01beea8",
@@ -14459,15 +14426,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:36.824Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4d40657351cf6495",
@@ -14554,15 +14513,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:37.306Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e0e22d6305fec1b3",
@@ -14625,15 +14576,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:37.529Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-461646f0f6533158",
@@ -14680,15 +14623,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:37.723Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2458c4039dbbadd2",
@@ -14775,15 +14710,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:37.963Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0767308a666a78b3",
@@ -14846,15 +14773,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:38.272Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-8d97132febce3279",
@@ -14909,15 +14828,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:38.771Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-5cee78e7962a0815",
@@ -14964,15 +14875,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:38.861Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-70ecc2245e4db9c2",
@@ -15019,15 +14922,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:38.897Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-26944ca2f17d31c7",
@@ -15074,15 +14969,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:39.204Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-6e2ec863c95c715c",
@@ -15129,15 +15016,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:39.309Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ffeda04523b5d51f",
@@ -15287,18 +15166,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:49.273Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/1895249/000110465926130675/cntm-20260930xs1a.htm: response size limit exceeded",
-        "https://www.sec.gov/Archives/edgar/data/1895249/000110465926124071/cntm-20260630xs1a.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-666bba0902f3f8c0",
@@ -15345,17 +15213,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:52.874Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2101833/000110465926130613/tmb-20260930xs1.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-8c557bcd91698d84",
@@ -15426,15 +15284,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:53.166Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e441cadc81c8eeb6",
@@ -15481,15 +15331,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:53.410Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-85c397b4f3e43664",
@@ -15536,15 +15378,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:53.504Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-f0a522bff80afe41",
@@ -15591,15 +15425,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:53.862Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-816b7b6133e57c5d",
@@ -15718,15 +15544,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:54.307Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-88f8e5e0dceebfc3",
@@ -15789,15 +15607,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:54.683Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fc5d579937ae6390",
@@ -15884,15 +15694,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:48:54.913Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4ed3135d5fa78aee",
@@ -15963,18 +15765,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:03.790Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm: response size limit exceeded",
-        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-45d53df939fe80ab",
@@ -16027,29 +15818,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Pelagos Insurance Capital Ltd",
-          "ticker": "PLGO",
-          "relationship": "material provider",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "When Bound Premium is used as a measure of capacity provided by our Capacity Providers, Pelagos Insurance Capital is presented net of reinsurance, while other Capacity Providers are presented gross of reinsurance, subject to certain adjustments made for intragroup and outwards reinsurance arrangements to better reflect each Capacity Provider’s share of premium.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2128185/000162828026075089/tfpgrouplimited-fx1a1.htm",
-          "sourceTitle": "TFP Group Ltd (TFP) SEC filing",
-          "confidence": 0.86,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:04.263Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 1,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e42496b2bcfe8768",
@@ -16096,15 +15867,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:04.359Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c09253b5c40427fc",
@@ -16167,15 +15930,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:04.790Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-47c4c8c53f7dc9bc",
@@ -16301,15 +16056,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:04.982Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1f5f661223bbc89b",
@@ -16364,15 +16111,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:05.408Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d79ee81023a93cca",
@@ -16443,15 +16182,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:05.499Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-75a06b874a6d014e",
@@ -16498,15 +16229,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:05.679Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-78b0f7c74db6588c",
@@ -16569,15 +16292,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:05.871Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7712fcc52ac87591",
@@ -16624,15 +16339,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:06.015Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9b2320db679ebdbf",
@@ -16742,15 +16449,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:06.075Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9c744bc9eb7717d6",
@@ -16829,15 +16528,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:06.702Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d4918048b1eaf9e3",
@@ -16900,15 +16591,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:07.374Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9ae8c0e0dcbfb76e",
@@ -16971,15 +16654,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:08.106Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fc786b4761c1d330",
@@ -17026,15 +16701,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:08.508Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e00542e04a984cac",
@@ -17105,15 +16772,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:09.210Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3401f477097667f9",
@@ -17176,15 +16835,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:09.787Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-87401e9586360491",
@@ -17239,15 +16890,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:10.262Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-936910141f8bd13d",
@@ -17302,15 +16945,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:10.445Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-04f745f66a059e8d",
@@ -17363,40 +16998,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "NVIDIA",
-          "ticker": "NVDA",
-          "relationship": "cloud provider",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "As a result of our obligations under our current customer contracts, we currently rely on third party OEMs to supply the NVIDIA GPUs we use in our infrastructure.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "sourceTitle": "Nscale plc SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        },
-        {
-          "company": "NVIDIA",
-          "ticker": "NVDA",
-          "relationship": "chip manufacturer",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "Since we do not have long-term supply guarantees or inventory stocks, and because our third-party suppliers rely on NVIDIA as a primary upstream GPU manufacturer, our suppliers rely on upstream semiconductor manufacturers which further heighten our supply chain risks.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "sourceTitle": "Nscale plc SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:11.187Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 2,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cb3133c45af045a5",
@@ -17467,70 +17071,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:11.584Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
-  },
-  {
-    "id": "ipo-7580343bf68c18ad",
-    "slug": "american-barrick-gold-corp",
-    "name": "American Barrick Gold Corp",
-    "legalName": "American Barrick Gold Corp",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": "2270 CORPORATE CIRCLE, SUITE 100, HENDERSON, NV, 89074",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": "NYSE",
-    "ticker": "price",
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-10",
-    "latestUpdateDate": "2026-11-10",
-    "filingType": "S-1",
-    "cik": "2162540",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "American Barrick Gold Corp S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm",
-        "publisher": "SEC",
-        "date": "2026-11-10",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "American Barrick Gold Corp filed S-1 with the SEC on 2026-11-10.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:11.822Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c28c05095eadf6d5",
@@ -17625,15 +17166,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:12.101Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-37ae247f82ff1d68",
@@ -17696,15 +17229,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:12.453Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-8961f1aa9f45b9c9",
@@ -17751,15 +17276,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:12.662Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0d3030fce2e48bd3",
@@ -17877,15 +17394,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:13.232Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-52efb9df7d25f0fa",
@@ -17932,15 +17441,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:13.485Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e0b8412ee602e50f",
@@ -17987,15 +17488,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:13.839Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-f9c3aed7fad1c7b8",
@@ -18050,15 +17543,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:14.359Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-147c7881d3c7daf8",
@@ -18168,15 +17653,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:14.432Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cabcac7a3ea2e41b",
@@ -18263,15 +17740,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:15.140Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3853a10c75a3972a",
@@ -18334,15 +17803,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:15.554Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9a0613ffc6f760e7",
@@ -18389,15 +17850,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:15.693Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1fd9cb6c1a2e4da1",
@@ -18444,15 +17897,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:15.932Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e33f24b929f05488",
@@ -18499,15 +17944,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:16.221Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1d685bc46833d282",
@@ -18594,73 +18031,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:24.305Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2114145/000121390026115596/ea0274222-16.htm: response size limit exceeded",
-        "https://www.sec.gov/Archives/edgar/data/2114145/000121390026113844/ea0274222-14.htm: response size limit exceeded"
-      ]
-    }
-  },
-  {
-    "id": "ipo-7baf10c65a67796f",
-    "slug": "ja-lika-corp",
-    "name": "Ja-Lika Corp",
-    "legalName": "Ja-Lika Corp",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": "1309 COFFEEN AVENUE STE 1200, SHERIDAN, WY, 82801",
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": "market",
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-11-02",
-    "latestUpdateDate": "2026-11-02",
-    "filingType": "S-1",
-    "cik": "2158764",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Ja-Lika Corp S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm",
-        "publisher": "SEC",
-        "date": "2026-11-02",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Ja-Lika Corp filed S-1 with the SEC on 2026-11-02.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:24.362Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-691109499aa2ee06",
@@ -18707,15 +18078,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:24.572Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-900f34990c202183",
@@ -18778,18 +18141,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:31.046Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/1966126/000121390026113463/ea0225257-14.htm: response size limit exceeded",
-        "https://www.sec.gov/Archives/edgar/data/1966126/000121390026108590/ea0225257-11.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a8ed8dfa905c6c6d",
@@ -18836,15 +18188,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:31.294Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-63004f8da0791d0a",
@@ -18891,15 +18235,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:31.373Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0e552687a1fd2af4",
@@ -18946,15 +18282,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:31.545Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e278c0236f137eff",
@@ -19009,15 +18337,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:31.891Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fcb0ebd4f549b48a",
@@ -19096,15 +18416,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:32.415Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-98bf256b9d1954f5",
@@ -19151,15 +18463,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:32.547Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-0fb17614e893edcb",
@@ -19246,15 +18550,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:32.895Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-16fb94d7fa2db600",
@@ -19333,15 +18629,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:33.203Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c4816e6a86fd6297",
@@ -19388,15 +18676,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:33.361Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-21b8a5fbb77f88cf",
@@ -19459,15 +18739,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:33.660Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fa9b97e16cd60bc1",
@@ -19522,15 +18794,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:33.997Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d279204f70d24623",
@@ -19585,15 +18849,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:34.224Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-57a1eb5a2385ce9f",
@@ -19640,15 +18896,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:34.450Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e1b18c5fcc16a67d",
@@ -19656,21 +18904,21 @@
     "name": "Essential Minerals Acquisition Corp (EMAC)",
     "legalName": "Essential Minerals Acquisition Corp (EMAC)",
     "sector": "Real Estate",
-    "industry": "Blank Checks",
+    "industry": null,
     "description": null,
-    "headquarters": "1/1 TULLY ROAD, EAST PERTH, 6004",
+    "headquarters": null,
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
     "sharesOffered": null,
     "sharesOfferedNum": null,
-    "offeringSize": "$157M",
-    "offeringSizeNum": 156625000,
+    "offeringSize": null,
+    "offeringSizeNum": null,
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": "Nasdaq",
-    "ticker": "EMAC",
+    "exchange": null,
+    "ticker": null,
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-20",
@@ -19719,15 +18967,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:35.041Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-8b3d57b425e8a1a2",
@@ -19735,9 +18975,9 @@
     "name": "POWERDYNE INTERNATIONAL, INC. (PWDY)",
     "legalName": "POWERDYNE INTERNATIONAL, INC. (PWDY)",
     "sector": "Technology",
-    "industry": "Services-Computer Processing & Data Preparation",
+    "industry": null,
     "description": null,
-    "headquarters": "45 MAIN STREET, NORTH READING, MA, 01864",
+    "headquarters": null,
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
@@ -19748,8 +18988,8 @@
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": "OTC",
-    "ticker": "PWDY",
+    "exchange": null,
+    "ticker": null,
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-20",
@@ -19768,7 +19008,7 @@
         "confidence": 1
       },
       {
-        "title": "POWERDYNE INTERNATIONAL, INC. (PWDY) S-1",
+        "title": "POWERDYNE INTERNATIONAL, INC. (PWDY) S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1435617/000149315226035488/forms-1a.htm",
         "publisher": "SEC",
         "date": "2026-07-30",
@@ -19790,15 +19030,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:35.150Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-43835f44a5a07757",
@@ -19845,17 +19077,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:38.833Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2100713/000121390026110742/ea0270298-12.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e7733eb1d392d2f8",
@@ -19974,15 +19196,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:39.181Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d794503b5c455343",
@@ -20069,15 +19283,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:39.718Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-5816f1b21b2e17ff",
@@ -20138,29 +19344,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Microsoft",
-          "ticker": "MSFT",
-          "relationship": "cloud provider",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "We depends on Microsoft Azure for the continued availability and performance of our platform.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm",
-          "sourceTitle": "Optimal AI Ltd SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:40.069Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 1,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e3949c30d9ffd74b",
@@ -20168,21 +19354,21 @@
     "name": "RZ Wellness Ltd",
     "legalName": "RZ Wellness Ltd",
     "sector": "Consumer",
-    "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+    "industry": null,
     "description": null,
-    "headquarters": "D109, LEVEL 1, BLOCK D, KELANA SQUARE,, JALAN SS7/26, PETALING JAYA, 47301",
+    "headquarters": null,
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
-    "sharesOffered": "5,500,000",
-    "sharesOfferedNum": 5500000,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
     "offeringSize": null,
     "offeringSizeNum": null,
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
     "exchange": null,
-    "ticker": "price",
+    "ticker": null,
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-16",
@@ -20215,15 +19401,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:40.249Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c80154f61f6a72a3",
@@ -20233,7 +19411,7 @@
     "sector": "Other",
     "industry": null,
     "description": null,
-    "headquarters": "1309 COFFEEN AVENUE STE 1200, SHERIDAN, WY, 82801",
+    "headquarters": null,
     "valuation": null,
     "valuationNum": null,
     "priceRange": null,
@@ -20244,8 +19422,8 @@
     "leadUnderwriters": [],
     "status": "filed",
     "statusLabel": "Filed",
-    "exchange": "Nasdaq",
-    "ticker": "market",
+    "exchange": null,
+    "ticker": null,
     "expected": null,
     "ipoDate": null,
     "filingDate": "2026-10-16",
@@ -20270,15 +19448,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:40.291Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3f4348440baef357",
@@ -20333,15 +19503,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:40.361Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e0f593df4570681d",
@@ -20396,15 +19558,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:40.675Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d7943b48816eda1c",
@@ -20459,15 +19613,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:41.071Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3c91818953f80634",
@@ -20546,15 +19692,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:41.071Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-069397bd2e7488ec",
@@ -20712,15 +19850,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:41.611Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-97e9276bb8174755",
@@ -20767,15 +19897,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:41.894Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-09176614c3b539dc",
@@ -20822,15 +19944,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:42.073Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-34f4a7f517f15c97",
@@ -20877,15 +19991,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:42.388Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c5b43c1807108d80",
@@ -20932,15 +20038,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:42.649Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-61fe62dd93c88449",
@@ -20989,7 +20087,7 @@
         "confidence": 1
       },
       {
-        "title": "Hall Chadwick Acquisition Corp II (HCAX) S-1",
+        "title": "Hall Chadwick Acquisition Corp II (HCAX) S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/2130219/000182912626008117/hallchadwickacq2_s1a.htm",
         "publisher": "SEC",
         "date": "2026-07-30",
@@ -21003,15 +20101,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:43.128Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a10e3bc4fe8ebbe3",
@@ -21090,15 +20180,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:43.675Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-435e7ef9e363d86a",
@@ -21169,15 +20251,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:44.213Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-6f8e75f186c3005e",
@@ -21240,15 +20314,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:44.465Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c367a66c0ee39e34",
@@ -21303,15 +20369,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:44.875Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9a042378d8fda306",
@@ -21366,15 +20424,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:45.322Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-99a7e0984d53ad5f",
@@ -21421,15 +20471,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:45.771Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-05d3dde6b4fd276f",
@@ -21484,15 +20526,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:45.833Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d1bca3ae4550e198",
@@ -21563,15 +20597,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:46.252Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a036d2936440c3ec",
@@ -21618,15 +20644,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:46.365Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ab880a75adbc9c41",
@@ -21673,15 +20691,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:46.632Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4604020f01210b2f",
@@ -21744,15 +20754,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:46.876Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-45d3d223a31f9a89",
@@ -21862,15 +20864,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:47.247Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-be6c411e7327b532",
@@ -21917,15 +20911,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:47.356Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1c578f7957e958fe",
@@ -21972,15 +20958,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:47.510Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-36ca1d4b34bc8971",
@@ -22027,15 +21005,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:47.780Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-e7db90b36e99f465",
@@ -22082,15 +21052,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:48.388Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ae053d1befd6f4f7",
@@ -22153,70 +21115,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:48.682Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
-  },
-  {
-    "id": "ipo-b1e330e6dd48a5ce",
-    "slug": "laris-growth-acquisition-corp-lars",
-    "name": "Laris Growth Acquisition Corp. (LARS)",
-    "legalName": "Laris Growth Acquisition Corp. (LARS)",
-    "sector": "Real Estate",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-09-30",
-    "latestUpdateDate": "2026-09-30",
-    "filingType": "S-1",
-    "cik": "2140589",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Laris Growth Acquisition Corp. (LARS) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm",
-        "publisher": "SEC",
-        "date": "2026-09-30",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Laris Growth Acquisition Corp. (LARS) filed S-1 with the SEC on 2026-09-30.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:49.000Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cdd8a866e8561f68",
@@ -22263,15 +21162,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:49.132Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cbd55fda8927a94d",
@@ -22318,15 +21209,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:49.276Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-77733e33c45f957a",
@@ -22373,15 +21256,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:49.504Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-6468b3165b3fb28b",
@@ -22428,15 +21303,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:49.765Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-55d6da0cd6140518",
@@ -22507,15 +21374,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:50.093Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-870d3e8c322b30d8",
@@ -22594,15 +21453,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:50.629Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-12af5db1c7bdd079",
@@ -22657,15 +21508,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:50.900Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9fcd47584f67b4e9",
@@ -22728,15 +21571,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:50.959Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-226f757c007e41da",
@@ -22813,51 +21648,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Alphabet",
-          "ticker": "GOOGL",
-          "relationship": "customer acquisition channel",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "11 Table of Contents Our business relies heavily on Facebook, Google, Amazon and many other social networks and search engines for customer acquisition.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2078149/000109690626001407/vrhi_s1z.htm",
-          "sourceTitle": "Veri MedTech Holdings, Inc. (VRHID) SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        },
-        {
-          "company": "Meta Platforms",
-          "ticker": "META",
-          "relationship": "customer acquisition channel",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "11 Table of Contents Our business relies heavily on Facebook, Google, Amazon and many other social networks and search engines for customer acquisition.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2078149/000109690626001407/vrhi_s1z.htm",
-          "sourceTitle": "Veri MedTech Holdings, Inc. (VRHID) SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        },
-        {
-          "company": "Amazon",
-          "ticker": "AMZN",
-          "relationship": "customer acquisition channel",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "11 Table of Contents Our business relies heavily on Facebook, Google, Amazon and many other social networks and search engines for customer acquisition.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2078149/000109690626001407/vrhi_s1z.htm",
-          "sourceTitle": "Veri MedTech Holdings, Inc. (VRHID) SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:51.289Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 3,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b4f00eb3fc421479",
@@ -22912,15 +21705,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:51.867Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b21be775c6a7237b",
@@ -22967,15 +21752,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:52.170Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-db09576be9a55d5b",
@@ -23022,15 +21799,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:52.233Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-235107ccb7a94d9e",
@@ -23077,15 +21846,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:52.394Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1addb09da57ea6e7",
@@ -23132,17 +21893,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:55.064Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/1889123/000121390026101444/ea0301910-01.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a8f896d09be02f8b",
@@ -23189,15 +21940,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:55.368Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-693649203ffa1f34",
@@ -23244,15 +21987,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:55.551Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-35dd4905866e4dcb",
@@ -23307,15 +22042,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:55.790Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1cac08b0b5bd9906",
@@ -23362,15 +22089,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:55.807Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1640683a8fb8396c",
@@ -23425,15 +22144,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:56.392Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b41c4a0bf3d6bcf2",
@@ -23488,15 +22199,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:56.515Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a935549fec54e30d",
@@ -23585,7 +22288,7 @@
         "confidence": 1
       },
       {
-        "title": "Lannister Mining Corp. F-1",
+        "title": "Lannister Mining Corp. F-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1851535/000121390026015533/ea0276320-f1a6_lannister.htm",
         "publisher": "SEC",
         "date": "2026-02-12",
@@ -23615,15 +22318,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:56.719Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9f587089c5464380",
@@ -23710,15 +22405,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:56.800Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a87e9cd428162eab",
@@ -23781,15 +22468,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:57.136Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d820a5e5cb6c61ef",
@@ -23868,15 +22547,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:57.490Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cb36ecd28d5cad2a",
@@ -23923,15 +22594,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:57.658Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-89d8ead8419a77b5",
@@ -23978,15 +22641,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:57.935Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1aa48d8b835f715f",
@@ -24041,15 +22696,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:58.239Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4b1526922b68979a",
@@ -24096,15 +22743,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:58.355Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7e9074ee230a2868",
@@ -24175,15 +22814,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:58.707Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-aa70c6eb900cacb1",
@@ -24254,15 +22885,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:59.003Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-03e8989ccf6e959d",
@@ -24309,15 +22932,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:59.158Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-67a00fd93a9f369e",
@@ -24364,15 +22979,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:59.414Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a270e8d2569f0e69",
@@ -24419,15 +23026,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:49:59.594Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bacc884eec79b1ae",
@@ -24482,15 +23081,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:00.266Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3bce2370fca5dbca",
@@ -24545,15 +23136,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:00.737Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-af0ab5d7bd2208e3",
@@ -24606,29 +23189,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Alphabet",
-          "ticker": "GOOGL",
-          "relationship": "cloud provider",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "The availability and effectiveness of our services depend on the continued operation of Google Cloud, and other third-party information technology and communications systems.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2095096/000149315226042440/formf-1.htm",
-          "sourceTitle": "Einride AB (ENRD, ENRDW) SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:01.435Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 1,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-622c4c962da5f529",
@@ -24691,15 +23254,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:01.757Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ee50bf84d84aa0f1",
@@ -24754,15 +23309,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:01.807Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-dfe9dc1760b4d9c4",
@@ -24809,17 +23356,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:04.776Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2092314/000121390026099277/ea0304685-01.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-86a592dca6429c1f",
@@ -24866,15 +23403,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:04.829Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-f0285b2aed6776ac",
@@ -24921,15 +23450,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:04.848Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-044f93bcd0fe4226",
@@ -24970,7 +23491,7 @@
         "confidence": 1
       },
       {
-        "title": "Gold Mountain Acquisition Corp. (GDMT) S-1",
+        "title": "Gold Mountain Acquisition Corp. (GDMT) S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/2105318/000149315226035448/forms-1a.htm",
         "publisher": "SEC",
         "date": "2026-07-30",
@@ -24984,15 +23505,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:05.237Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-8895da1ac5c813b7",
@@ -25110,15 +23623,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:05.463Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-5c46e08c25cbb942",
@@ -25165,15 +23670,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:05.564Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-346965321064f842",
@@ -25220,15 +23717,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:05.629Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-51a55a1f7907d18d",
@@ -25307,15 +23796,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:06.179Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-43d468e51683e49a",
@@ -25386,15 +23867,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:06.296Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-c40928cd5f21aae9",
@@ -25449,15 +23922,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:06.884Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7d9885b050634a2f",
@@ -25504,15 +23969,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:06.912Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1ec1745730461536",
@@ -25575,15 +24032,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:07.166Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bc3cb930459984d2",
@@ -25630,15 +24079,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:07.534Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-07f5ee1def728b20",
@@ -25701,15 +24142,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:07.704Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9eaea56bfe06e9ae",
@@ -25764,15 +24197,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:08.284Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-1dd3cb1d5eecf15b",
@@ -25819,15 +24244,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:08.613Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a0bdc7038da63fa7",
@@ -25882,15 +24299,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:08.735Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-4626331767b8cc68",
@@ -25945,15 +24354,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:09.086Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ddbc092698cde4f2",
@@ -26006,40 +24407,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Apple",
-          "ticker": "AAPL",
-          "relationship": "distribution platform",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "11 We rely on the Apple iOS and Google Play app store ecosystems, and changes to these ecosystems or their policies could adversely affect our business, financial condition, and results of operations.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026060183/aura-sx1a.htm",
-          "sourceTitle": "Aura Consolidated Group, Inc. SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        },
-        {
-          "company": "Alphabet",
-          "ticker": "GOOGL",
-          "relationship": "distribution platform",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "11 We rely on the Apple iOS and Google Play app store ecosystems, and changes to these ecosystems or their policies could adversely affect our business, financial condition, and results of operations.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026060183/aura-sx1a.htm",
-          "sourceTitle": "Aura Consolidated Group, Inc. SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:09.686Z",
-      "status": "complete",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 2,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d5d297d1359f6490",
@@ -26094,15 +24464,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:10.188Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bc1b843695fca6f6",
@@ -26149,15 +24511,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:10.434Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-3acad518c15d9280",
@@ -26228,15 +24582,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:10.784Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-089a98df13c4f87c",
@@ -26291,15 +24637,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:11.495Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cdf75d9a06c9396e",
@@ -26346,15 +24684,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:11.788Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b769dd5da4cd79d4",
@@ -26401,15 +24731,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:11.821Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-6c84b21a0d874d0a",
@@ -26454,29 +24776,9 @@
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": [
-        {
-          "company": "Amazon",
-          "ticker": "AMZN",
-          "relationship": "cloud provider",
-          "dependencyType": "ipo_company_depends_on",
-          "rationale": "A material part of our success depends on our ability to effectively manage our small team of independent contractors and our relationship with Amazon Web Services (AWS), which hosts our entire platform.",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2124913/000164033426001434/logoom_s1.htm",
-          "sourceTitle": "LOGOOM TECHNOLOGIES, INC. SEC filing",
-          "confidence": 0.92,
-          "extractionMethod": "sec-dependency-v2"
-        }
-      ]
+      "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:11.877Z",
-      "status": "complete",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 1,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-9f1e8694958ce13a",
@@ -26531,15 +24833,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:12.082Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-cf706063c713304a",
@@ -26594,72 +24888,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:12.459Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
-  },
-  {
-    "id": "ipo-4b895355a27dca0d",
-    "slug": "tailored-brands-inc-de-menw",
-    "name": "Tailored Brands, Inc. / DE (MENW)",
-    "legalName": "Tailored Brands, Inc. / DE (MENW)",
-    "sector": "Consumer",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-08-31",
-    "latestUpdateDate": "2026-08-31",
-    "filingType": "S-1",
-    "cik": "2045151",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Tailored Brands, Inc. / DE (MENW) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm",
-        "publisher": "SEC",
-        "date": "2026-08-31",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Tailored Brands, Inc. / DE (MENW) filed S-1 with the SEC on 2026-08-31.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:15.363Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-171aa759affe5665",
@@ -26706,15 +24935,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:15.363Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ae1a8efa40726419",
@@ -26809,15 +25030,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:15.594Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bb33eb6330d9347a",
@@ -26864,15 +25077,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:15.789Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7095719108fa614e",
@@ -26919,17 +25124,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:18.683Z",
-      "status": "fetch_failed",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": [
-        "https://www.sec.gov/Archives/edgar/data/2097725/000119312526372035/ck0002097725-20260828.htm: response size limit exceeded"
-      ]
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2fc51f24a442c9df",
@@ -27063,15 +25258,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:18.903Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-03e31b5232962df3",
@@ -27118,15 +25305,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:19.134Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b46ef808b7fe8974",
@@ -27173,15 +25352,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:19.383Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-49ef5965129ed06a",
@@ -27252,15 +25423,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:19.821Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-63e1eae32379ac5f",
@@ -27307,15 +25470,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:19.870Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-5d1bc4604a52b818",
@@ -27370,15 +25525,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:20.359Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-049f2b4796ff9d27",
@@ -27425,15 +25572,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:20.625Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-955261a17584d699",
@@ -27480,15 +25619,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:20.728Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-d2503bea2ced743d",
@@ -27535,15 +25666,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:20.920Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fa53ca48dc593f95",
@@ -27630,15 +25753,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:21.241Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b9a241d81c829fdf",
@@ -27685,15 +25800,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:21.261Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-ba4fa5f26e78c7a1",
@@ -27740,15 +25847,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:21.373Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-bbcb0745c3c5b53f",
@@ -27827,15 +25926,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:21.396Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-b00223b4c07abfa4",
@@ -27882,15 +25973,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:21.635Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-729b91e5cc805f7f",
@@ -27945,15 +26028,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:22.303Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-036059e649166fc0",
@@ -28024,15 +26099,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:22.328Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-68b1ff1783079e67",
@@ -28087,15 +26154,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:22.689Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-2ba1d9d1c1873a3e",
@@ -28142,15 +26201,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:22.987Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-df7b7641b81baaff",
@@ -28205,15 +26256,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:23.082Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-7b731c860c7acf30",
@@ -28260,15 +26303,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:23.099Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 1,
-      "sourceUrlsAttempted": 1,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-fb97937779ad9544",
@@ -28339,15 +26374,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:23.338Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-a6637ac34d7d504a",
@@ -28434,15 +26461,7 @@
       "publicCompaniesDependingOnIPO": [],
       "publicCompaniesIPOCompanyDependsOn": []
     },
-    "dependencyIngestion": {
-      "parserVersion": "sec-dependency-v2",
-      "attemptedAt": "2026-12-12T00:50:23.895Z",
-      "status": "no_evidence",
-      "sourceUrlsFound": 2,
-      "sourceUrlsAttempted": 2,
-      "edgesFound": 0,
-      "errors": []
-    }
+    "dependencyIngestion": null
   },
   {
     "id": "ipo-990359107a973042",
@@ -30284,61 +28303,6 @@
       }
     ],
     "notes": "SL Science Holding Ltd (SLBT) filed F-1 with the SEC on 2026-07-31.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-d4b51b759eccd8fd",
-    "slug": "mobbquest-inc",
-    "name": "MobbQuest Inc.",
-    "legalName": "MobbQuest Inc.",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "filed",
-    "statusLabel": "Filed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": null,
-    "filingDate": "2026-07-30",
-    "latestUpdateDate": "2026-07-30",
-    "filingType": "S-1",
-    "cik": "2109817",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000008/mobq_s1a.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "MobbQuest Inc. S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000008/mobq_s1a.htm",
-        "publisher": "SEC",
-        "date": "2026-07-30",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "MobbQuest Inc. S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000006/mobq_s1a.htm",
-        "publisher": "SEC",
-        "date": "2026-06-25",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "MobbQuest Inc. filed S-1 with the SEC on 2026-07-30.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -89243,6 +87207,219 @@
     "dependencyIngestion": null
   },
   {
+    "id": "ipo-b74deb558700ac7d",
+    "slug": "auddia-inc-auud",
+    "name": "AUDDIA INC. (AUUD)",
+    "legalName": "AUDDIA INC. (AUUD)",
+    "sector": "Technology",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-11",
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "S-1",
+    "cik": "1554818",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/auddia_s1a1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "AUDDIA INC. (AUUD) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/auddia_s1a1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "AUDDIA INC. (AUUD) S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm",
+        "publisher": "SEC",
+        "date": "2026-11-27",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "AUDDIA INC. (AUUD) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826003222/auddia_424b4.htm",
+        "publisher": "SEC",
+        "date": "2026-04-27",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "AUDDIA INC. (AUUD) filed S-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-8dc876e65174e0e1",
+    "slug": "imc-rare-earths-ltd-imc",
+    "name": "IMC Rare Earths Ltd (IMC)",
+    "legalName": "IMC Rare Earths Ltd (IMC)",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-11",
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "F-1",
+    "cik": "2098395",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226056435/formf-1.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "IMC Rare Earths Ltd (IMC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226056435/formf-1.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "IMC Rare Earths Ltd (IMC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226038495/formf-1.htm",
+        "publisher": "SEC",
+        "date": "2026-08-14",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "IMC Rare Earths Ltd (IMC) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226035207/form424b4.htm",
+        "publisher": "SEC",
+        "date": "2026-07-29",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "IMC Rare Earths Ltd (IMC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226033155/formf-1a.htm",
+        "publisher": "SEC",
+        "date": "2026-07-14",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "IMC Rare Earths Ltd (IMC) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226032946/formf-1a.htm",
+        "publisher": "SEC",
+        "date": "2026-07-13",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "IMC Rare Earths Ltd F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226031322/formf-1.htm",
+        "publisher": "SEC",
+        "date": "2026-06-30",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "IMC Rare Earths Ltd (IMC) filed F-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
+    "id": "ipo-525dd77a220e7859",
+    "slug": "smart-logistics-global-ltd-slgb",
+    "name": "Smart Logistics Global Ltd (SLGB)",
+    "legalName": "Smart Logistics Global Ltd (SLGB)",
+    "sector": "Other",
+    "industry": null,
+    "description": null,
+    "headquarters": null,
+    "valuation": null,
+    "valuationNum": null,
+    "priceRange": null,
+    "sharesOffered": null,
+    "sharesOfferedNum": null,
+    "offeringSize": null,
+    "offeringSizeNum": null,
+    "leadUnderwriters": [],
+    "status": "completed",
+    "statusLabel": "Completed",
+    "exchange": null,
+    "ticker": null,
+    "expected": null,
+    "ipoDate": "2026-12-11",
+    "filingDate": "2026-12-11",
+    "latestUpdateDate": "2026-12-11",
+    "filingType": "F-1",
+    "cik": "1987189",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1987189/000121390026129001/ea0314945-f1_smart.htm",
+    "source": "SEC",
+    "sources": [
+      {
+        "title": "Smart Logistics Global Ltd (SLGB) F-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1987189/000121390026129001/ea0314945-f1_smart.htm",
+        "publisher": "SEC",
+        "date": "2026-12-11",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Smart Logistics Global Ltd (SLGB) 424B4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1987189/000189341725000019/form424b4.htm",
+        "publisher": "SEC",
+        "date": "2025-10-15",
+        "type": "filing",
+        "confidence": 1
+      },
+      {
+        "title": "Smart Logistics Global Ltd RW",
+        "url": "https://www.sec.gov/Archives/edgar/data/1987189/000198718925000003/form_wd.htm",
+        "publisher": "SEC",
+        "date": "2025-07-14",
+        "type": "filing",
+        "confidence": 1
+      }
+    ],
+    "notes": "Smart Logistics Global Ltd (SLGB) filed F-1 with the SEC on 2026-12-11.",
+    "tags": [],
+    "dependencyGraph": {
+      "publicCompaniesDependingOnIPO": [],
+      "publicCompaniesIPOCompanyDependsOn": []
+    },
+    "dependencyIngestion": null
+  },
+  {
     "id": "ipo-b4a3e4fa7e545723",
     "slug": "abvc-biopharma-inc-abvc-ecoc",
     "name": "ABVC BIOPHARMA, INC. (ABVC, ECOC)",
@@ -92009,61 +90186,6 @@
       }
     ],
     "notes": "Uptrend Holdings Ltd filed 424B4 with the SEC on 2026-11-30.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-b74deb558700ac7d",
-    "slug": "auddia-inc-auud",
-    "name": "AUDDIA INC. (AUUD)",
-    "legalName": "AUDDIA INC. (AUUD)",
-    "sector": "Technology",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": "2026-11-27",
-    "filingDate": "2026-11-27",
-    "latestUpdateDate": "2026-11-27",
-    "filingType": "S-1",
-    "cik": "1554818",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "AUDDIA INC. (AUUD) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm",
-        "publisher": "SEC",
-        "date": "2026-11-27",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "AUDDIA INC. (AUUD) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826003222/auddia_424b4.htm",
-        "publisher": "SEC",
-        "date": "2026-04-27",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "AUDDIA INC. (AUUD) filed S-1 with the SEC on 2026-11-27.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -100304,14 +98426,6 @@
         "confidence": 1
       },
       {
-        "title": "Laser Photonics Corp (LASE) S-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226035437/forms-1.htm",
-        "publisher": "SEC",
-        "date": "2026-07-30",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
         "title": "Laser Photonics Corp (LASE) 424B4",
         "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226005741/form424b4.htm",
         "publisher": "SEC",
@@ -102136,85 +100250,6 @@
     "dependencyIngestion": null
   },
   {
-    "id": "ipo-8dc876e65174e0e1",
-    "slug": "imc-rare-earths-ltd-imc",
-    "name": "IMC Rare Earths Ltd (IMC)",
-    "legalName": "IMC Rare Earths Ltd (IMC)",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": "2026-08-14",
-    "filingDate": "2026-08-14",
-    "latestUpdateDate": "2026-08-14",
-    "filingType": "F-1",
-    "cik": "2098395",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226038495/formf-1.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "IMC Rare Earths Ltd (IMC) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226038495/formf-1.htm",
-        "publisher": "SEC",
-        "date": "2026-08-14",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "IMC Rare Earths Ltd (IMC) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226035207/form424b4.htm",
-        "publisher": "SEC",
-        "date": "2026-07-29",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "IMC Rare Earths Ltd (IMC) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226033155/formf-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-07-14",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "IMC Rare Earths Ltd (IMC) F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226032946/formf-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-07-13",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "IMC Rare Earths Ltd F-1",
-        "url": "https://www.sec.gov/Archives/edgar/data/2098395/000149315226031322/formf-1.htm",
-        "publisher": "SEC",
-        "date": "2026-06-30",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "IMC Rare Earths Ltd (IMC) filed F-1 with the SEC on 2026-08-14.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
     "id": "ipo-fe66b98337530039",
     "slug": "londian-wason-new-energy-tech-inc",
     "name": "Londian Wason New Energy Tech Inc.",
@@ -103175,7 +101210,7 @@
         "confidence": 1
       },
       {
-        "title": "Braveheart Bio, Inc. (BRVE) S-1",
+        "title": "Braveheart Bio, Inc. (BRVE) S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026050756/braveheartbioinc-sx1a.htm",
         "publisher": "SEC",
         "date": "2026-07-30",
@@ -105461,14 +103496,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1263364/000149315226027323/forms-1a.htm",
         "publisher": "SEC",
         "date": "2026-06-04",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Idaho Copper Corp (COPR) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/1263364/000149315226022155/forms-1a.htm",
-        "publisher": "SEC",
-        "date": "2026-05-11",
         "type": "filing",
         "confidence": 1
       }
@@ -109317,14 +107344,6 @@
         "date": "2026-05-14",
         "type": "filing",
         "confidence": 1
-      },
-      {
-        "title": "Lincoln International, Inc. (LCLN) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/1925283/000162828026033128/lincolninternational-sx1a.htm",
-        "publisher": "SEC",
-        "date": "2026-05-11",
-        "type": "filing",
-        "confidence": 1
       }
     ],
     "notes": "Lincoln International, Inc. (LCLN) filed 424B4 with the SEC on 2026-05-21.",
@@ -110145,7 +108164,7 @@
         "confidence": 1
       },
       {
-        "title": "XORTX Therapeutics Inc. (XRTX) F-1",
+        "title": "XORTX Therapeutics Inc. (XRTX) F-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1729214/000110465926014489/tm265452-1_f1a.htm",
         "publisher": "SEC",
         "date": "2026-02-13",
@@ -110243,14 +108262,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
         "publisher": "SEC",
         "date": "2026-05-14",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Cerebras Systems Inc. (CBRS) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/cerebras-sx1a2.htm",
-        "publisher": "SEC",
-        "date": "2026-05-11",
         "type": "filing",
         "confidence": 1
       },
@@ -110353,14 +108364,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
         "publisher": "SEC",
         "date": "2026-05-14",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Fervo Energy Co (FRVO) S-1/A",
-        "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026033127/fervoenergy-sx1a3.htm",
-        "publisher": "SEC",
-        "date": "2026-05-11",
         "type": "filing",
         "confidence": 1
       }
@@ -122364,61 +120367,6 @@
       }
     ],
     "notes": "Maze Therapeutics, Inc. (MAZE) filed 424B4 with the SEC on 2025-01-31.",
-    "tags": [],
-    "dependencyGraph": {
-      "publicCompaniesDependingOnIPO": [],
-      "publicCompaniesIPOCompanyDependsOn": []
-    },
-    "dependencyIngestion": null
-  },
-  {
-    "id": "ipo-525dd77a220e7859",
-    "slug": "smart-logistics-global-ltd-slgb",
-    "name": "Smart Logistics Global Ltd (SLGB)",
-    "legalName": "Smart Logistics Global Ltd (SLGB)",
-    "sector": "Other",
-    "industry": null,
-    "description": null,
-    "headquarters": null,
-    "valuation": null,
-    "valuationNum": null,
-    "priceRange": null,
-    "sharesOffered": null,
-    "sharesOfferedNum": null,
-    "offeringSize": null,
-    "offeringSizeNum": null,
-    "leadUnderwriters": [],
-    "status": "completed",
-    "statusLabel": "Completed",
-    "exchange": null,
-    "ticker": null,
-    "expected": null,
-    "ipoDate": "2025-10-15",
-    "filingDate": "2025-10-15",
-    "latestUpdateDate": "2025-10-15",
-    "filingType": "424B4",
-    "cik": "1987189",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1987189/000189341725000019/form424b4.htm",
-    "source": "SEC",
-    "sources": [
-      {
-        "title": "Smart Logistics Global Ltd (SLGB) 424B4",
-        "url": "https://www.sec.gov/Archives/edgar/data/1987189/000189341725000019/form424b4.htm",
-        "publisher": "SEC",
-        "date": "2025-10-15",
-        "type": "filing",
-        "confidence": 1
-      },
-      {
-        "title": "Smart Logistics Global Ltd RW",
-        "url": "https://www.sec.gov/Archives/edgar/data/1987189/000198718925000003/form_wd.htm",
-        "publisher": "SEC",
-        "date": "2025-07-14",
-        "type": "filing",
-        "confidence": 1
-      }
-    ],
-    "notes": "Smart Logistics Global Ltd (SLGB) filed 424B4 with the SEC on 2025-10-15.",
     "tags": [],
     "dependencyGraph": {
       "publicCompaniesDependingOnIPO": [],
@@ -194565,7 +192513,7 @@
         "confidence": 1
       },
       {
-        "title": "GridAI Technologies Corp. (GRDX) S-1",
+        "title": "GridAI Technologies Corp. (GRDX) S-1/A",
         "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926089198/tm2615795d6_s1a.htm",
         "publisher": "SEC",
         "date": "2026-07-31",
